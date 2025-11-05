@@ -1,0 +1,14 @@
+{
+  "name": "exp1_connection_display",
+  "version": "1.0.0",
+  "description": "Experiment 1 – Simple Database Connection & Display",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.15.3"
+  }
+}
